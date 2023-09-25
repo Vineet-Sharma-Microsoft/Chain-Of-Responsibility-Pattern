@@ -1,8 +1,13 @@
 ## Introduction
 
-This is a simple pipeline example for a .NET Core application, showing just
-how easy it is to get up and running with .NET development using GitLab.
 
+The Chain of Responsibility design pattern is a behavioral design pattern that allows you to create a chain of objects where each object can process a request and decide whether to handle it or pass it to the next object in the chain. This pattern is useful when you have a series of processing steps, and the order or responsibility of each step can change dynamically.
+
+In .NET Core 7 (or later), you can implement the Chain of Responsibility pattern to process fruit objects in a chain. 
+
+In this example, we have three concrete handlers (`SmallFruitHandler`, `MediumFruitHandler`, and `LargeFruitHandler`) that process fruits based on their size. The handlers are linked in a chain, and a fruit object is passed through the chain. Each handler decides whether it can handle the fruit or passes it to the next handler in the chain.
+
+When you run this program, you'll see that fruits are processed by the appropriate handler based on their size. This demonstrates the Chain of Responsibility pattern in .NET Core 7 (or later).
 # Reference links
 
 - [GitLab CI Documentation](https://docs.gitlab.com/ee/ci/)
